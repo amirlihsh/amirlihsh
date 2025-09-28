@@ -3,7 +3,8 @@
 I'm interested in programming and I'm slowly entering the world of software development.
 I'm currently learning the basics like Git, GitHub, and different languages ​​like Python and JavaScript.
 
-## 👀 I’m also interested in : Crypto and Financial markets
+## 👀 I’m also interested in
+- Crypto and Financial markets
 
 ## 💻 Skills and interests
 - Python (learning)
